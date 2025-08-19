@@ -2,7 +2,7 @@
 
 Create service `/etc/systemd/system/snell.service`:
 
-```toml
+```ini
 [Unit]
 Description=Snell Server
 After=network.target
