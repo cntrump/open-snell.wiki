@@ -23,7 +23,7 @@ WantedBy=multi-user.target
 
 Enable service:
 
-```bash
+```shell
 $ sudo systemctl daemon-reload
 $ sudo systemctl enable snell
 ```
